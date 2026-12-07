@@ -1,2 +1,9 @@
 # robotics-dec-2026
 Python + MATLAB/Simulink robotics skill-building, Dec 2026 – Jan 2027. Daily exercises, comparison plots, ROS 2 and Gazebo.
+# Robotics Skill Plan: Dec 2026 – Jan 2027
+
+Learning Python and MATLAB/Simulink for robotics. Each week I build
+the same thing in both tools and compare the results.
+
+## Progress
+- Dec 7: Python 3.11 and VS Code set up, first lessons started
