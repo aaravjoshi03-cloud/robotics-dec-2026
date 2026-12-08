@@ -7,3 +7,5 @@ the same thing in both tools and compare the results.
 
 ## Progress
 - Dec 7: Python 3.11 and VS Code set up, first lessons started
+- Dec 8: Finished Day 1 tasks: temperature converter and voltage divider in Python
+- Dec 8: Started loops and functions
