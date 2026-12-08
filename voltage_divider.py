@@ -1,0 +1,6 @@
+print("A voltage divider takes an input voltage and splits it across two resistors in series, so the output is a fraction of the input.")
+v_in=float(input("Enter input voltage: "))
+r1=float(input("Enter value of first resistor: "))
+r2=float(input("Enter value of second resistor: "))
+v_out=v_in*r2/(r1+r2)
+print("Output Voltage is: ", +v_out)
