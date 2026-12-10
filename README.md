@@ -8,4 +8,7 @@ the same thing in both tools and compare the results.
 ## Progress
 - Dec 7: Python 3.11 and VS Code set up, first lessons started
 - Dec 8: Finished Day 1 tasks: temperature converter and voltage divider in Python
-- Dec 8: Started loops and functions
+         Started loops and functions
+- Dec 9: Got pulled away by other things, so no Python progress
+
+- Dec 10: Finished conditional statements and wrote 3 small programs, which were easy
