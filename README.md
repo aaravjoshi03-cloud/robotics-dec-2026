@@ -15,15 +15,15 @@ the same thing in both tools and compare the results.
 - Dec 13: Finished **Python for Everybody, Course 1**, including loops and functions
 
 ### Programs added (Dec 11–13)
-| File | What it does |
-|------|--------------|
-| `greeting.py` | Takes a name and prints a greeting |
-| `largest_val.py` | Finds the largest value using a loop |
-| `smallest_val.py` | Finds the smallest value using a loop |
-| `small_and_large.py` | Finds both the smallest and largest values |
-| `small_and_large2.py` | Second version of the above |
-| `tot_avg.py` | Calculates the total and average of the numbers entered |
-| `pay_calc3.py` | Third version of the pay calculator |
+| File | 
+|------|
+| `greeting.py` | 
+| `largest_val.py` | 
+| `smallest_val.py` | 
+| `small_and_large.py` | 
+| `small_and_large2.py` | 
+| `tot_avg.py` |
+| `pay_calc3.py` |
 
 ### Next
 Course 2: data structures and files, then the first Python-to-MATLAB CSV handoff (Dec 15).
